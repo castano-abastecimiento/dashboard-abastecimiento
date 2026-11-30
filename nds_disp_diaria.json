@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-27T09:55:18",
+ "generado": "2026-11-30T09:54:26",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6522,6 +6522,64 @@
     {
      "sku": "400452",
      "desc": "PP ETIQ. ROJO 80x100MM"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-30",
+   "disp": 97.4,
+   "n_solic": 465,
+   "n_cero": 12,
+   "n_excl_granel": 7,
+   "n_anom_neg": 4,
+   "skus_cero": [
+    {
+     "sku": "300068",
+     "desc": "CLAVOS DE OLOR"
+    },
+    {
+     "sku": "300090",
+     "desc": "ACIDO ASCORBICO"
+    },
+    {
+     "sku": "300186",
+     "desc": "ALMENDRAS FILETADAS"
+    },
+    {
+     "sku": "300211",
+     "desc": "CIBOULETTE"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300373",
+     "desc": "MASA MADRE FERMAID CREME"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400108",
+     "desc": "ETIQ DD BERLIN MANJAR P1 06.21"
+    },
+    {
+     "sku": "400634",
+     "desc": "FILM CAS CROCATA 4 UN 01.26"
+    },
+    {
+     "sku": "400636",
+     "desc": "ETIQ CAS ENSALADA POLLO APANADO 12.25"
     },
     {
      "sku": "400713",
