@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T09:54:26",
+ "generado": "2026-12-01T09:57:54",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6580,6 +6580,84 @@
     {
      "sku": "400636",
      "desc": "ETIQ CAS ENSALADA POLLO APANADO 12.25"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "disp": 96.4,
+   "n_solic": 475,
+   "n_cero": 17,
+   "n_excl_granel": 7,
+   "n_anom_neg": 5,
+   "skus_cero": [
+    {
+     "sku": "300027",
+     "desc": "PP ESENCIA U"
+    },
+    {
+     "sku": "300068",
+     "desc": "CLAVOS DE OLOR"
+    },
+    {
+     "sku": "300186",
+     "desc": "ALMENDRAS FILETADAS"
+    },
+    {
+     "sku": "300204",
+     "desc": "SEMILLA DE MARAVILLA TOSTADA"
+    },
+    {
+     "sku": "300211",
+     "desc": "CIBOULETTE"
+    },
+    {
+     "sku": "300223",
+     "desc": "HARINA INTEGRAL WG SACO"
+    },
+    {
+     "sku": "300247",
+     "desc": "COLORANTE GLASE ROJO NAVIDAD"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300373",
+     "desc": "MASA MADRE FERMAID CREME"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "300548",
+     "desc": "SABOR VAINILLA 275-33"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400374",
+     "desc": "PP ETIQ. PRODUCTO CALIPSO 80X100MM"
+    },
+    {
+     "sku": "400398",
+     "desc": "PP ETIQ. AZUL  80x100MM"
+    },
+    {
+     "sku": "400636",
+     "desc": "ETIQ CAS ENSALADA POLLO APANADO 12.25"
+    },
+    {
+     "sku": "400674",
+     "desc": "BOLSA PP CAS CLASICO 450G 09.26"
     },
     {
      "sku": "400713",
