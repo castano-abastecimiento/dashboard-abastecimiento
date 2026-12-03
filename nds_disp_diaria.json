@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T10:28:44",
+ "generado": "2026-12-03T10:12:11",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6700,6 +6700,56 @@
     {
      "sku": "400087",
      "desc": "FILM BOPP 300 X 0,045 (LÍNEA GALLETA)"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-03",
+   "disp": 97.7,
+   "n_solic": 430,
+   "n_cero": 10,
+   "n_excl_granel": 7,
+   "n_anom_neg": 5,
+   "skus_cero": [
+    {
+     "sku": "300115",
+     "desc": "ACEITUNA DESHUESADA-EMPANADA"
+    },
+    {
+     "sku": "300204",
+     "desc": "SEMILLA DE MARAVILLA TOSTADA"
+    },
+    {
+     "sku": "300247",
+     "desc": "COLORANTE GLASE ROJO NAVIDAD"
+    },
+    {
+     "sku": "300249",
+     "desc": "CEREZA"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400087",
+     "desc": "FILM BOPP 300 X 0,045 (LÍNEA GALLETA)"
+    },
+    {
+     "sku": "400634",
+     "desc": "FILM CAS CROCATA 4 UN 01.26"
     },
     {
      "sku": "400713",
