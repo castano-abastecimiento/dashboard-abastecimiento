@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T10:12:11",
+ "generado": "2026-12-04T09:51:41",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6750,6 +6750,32 @@
     {
      "sku": "400634",
      "desc": "FILM CAS CROCATA 4 UN 01.26"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-04",
+   "disp": 97.5,
+   "n_solic": 159,
+   "n_cero": 4,
+   "n_excl_granel": 0,
+   "n_anom_neg": 4,
+   "skus_cero": [
+    {
+     "sku": "300373",
+     "desc": "MASA MADRE FERMAID CREME"
+    },
+    {
+     "sku": "300425",
+     "desc": "HARINA DE PAPA"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
     },
     {
      "sku": "400713",
