@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T09:51:41",
+ "generado": "2026-12-07T10:47:06",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6776,6 +6776,92 @@
     {
      "sku": "400043",
      "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-07",
+   "disp": 96.0,
+   "n_solic": 473,
+   "n_cero": 19,
+   "n_excl_granel": 7,
+   "n_anom_neg": 3,
+   "skus_cero": [
+    {
+     "sku": "300012",
+     "desc": "PP ANIS POLVO"
+    },
+    {
+     "sku": "300013",
+     "desc": "PP CARDAMOMO"
+    },
+    {
+     "sku": "300068",
+     "desc": "CLAVOS DE OLOR"
+    },
+    {
+     "sku": "300072",
+     "desc": "VAINILLINA POLVO"
+    },
+    {
+     "sku": "300108",
+     "desc": "CRANBERRIES SLICE"
+    },
+    {
+     "sku": "300152",
+     "desc": "MELON TUNA"
+    },
+    {
+     "sku": "300184",
+     "desc": "CEBOLLINES"
+    },
+    {
+     "sku": "300245",
+     "desc": "PIÑA TROZO KG"
+    },
+    {
+     "sku": "300247",
+     "desc": "COLORANTE GLASE ROJO NAVIDAD"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300343",
+     "desc": "QUESO VEGANO SABOR CHEDDAR"
+    },
+    {
+     "sku": "300373",
+     "desc": "MASA MADRE FERMAID CREME"
+    },
+    {
+     "sku": "300503",
+     "desc": "ACEITE CON TOCOFEROL TOTEM"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "300585",
+     "desc": "QUESO MOZARELLA"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400366",
+     "desc": "PP PIROTIN 17x5 LISO"
+    },
+    {
+     "sku": "400634",
+     "desc": "FILM CAS CROCATA 4 UN 01.26"
     },
     {
      "sku": "400713",
