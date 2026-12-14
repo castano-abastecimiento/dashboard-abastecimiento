@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T10:03:10",
+ "generado": "2026-12-14T13:34:32",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6920,6 +6920,68 @@
     {
      "sku": "400445",
      "desc": "PP CINTA EMBALAJE 72x1000 45 MIC"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-14",
+   "disp": 97.1,
+   "n_solic": 446,
+   "n_cero": 13,
+   "n_excl_granel": 7,
+   "n_anom_neg": 5,
+   "skus_cero": [
+    {
+     "sku": "300150",
+     "desc": "PEREJIL DESHIDRATADO"
+    },
+    {
+     "sku": "300184",
+     "desc": "CEBOLLINES"
+    },
+    {
+     "sku": "300247",
+     "desc": "COLORANTE GLASE ROJO NAVIDAD"
+    },
+    {
+     "sku": "300295",
+     "desc": "INTENS FRESHNES NG"
+    },
+    {
+     "sku": "300313",
+     "desc": "CARNE PICADA CUBO"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300478",
+     "desc": "PP CRAMBERRIES SLICES"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400345",
+     "desc": "ETIQ CAST LOGO NAVIDAD 11.24"
+    },
+    {
+     "sku": "400445",
+     "desc": "PP CINTA EMBALAJE 72x1000 45 MIC"
+    },
+    {
+     "sku": "400674",
+     "desc": "BOLSA PP CAS CLASICO 450G 09.26"
     },
     {
      "sku": "400713",
