@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T13:34:32",
+ "generado": "2026-12-16T09:55:22",
  "dias": [
   {
    "fecha": "2025-12-30",
@@ -6982,6 +6982,68 @@
     {
      "sku": "400674",
      "desc": "BOLSA PP CAS CLASICO 450G 09.26"
+    },
+    {
+     "sku": "400713",
+     "desc": "CAJA PAN 600 X 400 X 210"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "disp": 97.2,
+   "n_solic": 458,
+   "n_cero": 13,
+   "n_excl_granel": 7,
+   "n_anom_neg": 5,
+   "skus_cero": [
+    {
+     "sku": "300150",
+     "desc": "PEREJIL DESHIDRATADO"
+    },
+    {
+     "sku": "300184",
+     "desc": "CEBOLLINES"
+    },
+    {
+     "sku": "300247",
+     "desc": "COLORANTE GLASE ROJO NAVIDAD"
+    },
+    {
+     "sku": "300326",
+     "desc": "OREGANO HOJA KG"
+    },
+    {
+     "sku": "300478",
+     "desc": "PP CRAMBERRIES SLICES"
+    },
+    {
+     "sku": "300506",
+     "desc": "SABORIZANTE QUESO MANTECOSO Q2576926"
+    },
+    {
+     "sku": "300535",
+     "desc": "JARABE REMOJO"
+    },
+    {
+     "sku": "400043",
+     "desc": "ETIQ.SATO LOTE/CONSUMIR HASTA"
+    },
+    {
+     "sku": "400291",
+     "desc": "BOLSA CAS MIGA G BCO 05.24 PEBD40"
+    },
+    {
+     "sku": "400345",
+     "desc": "ETIQ CAST LOGO NAVIDAD 11.24"
+    },
+    {
+     "sku": "400445",
+     "desc": "PP CINTA EMBALAJE 72x1000 45 MIC"
+    },
+    {
+     "sku": "400634",
+     "desc": "FILM CAS CROCATA 4 UN 01.26"
     },
     {
      "sku": "400713",
